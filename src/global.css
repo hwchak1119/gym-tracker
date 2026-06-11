@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@theme {
+  --color-ink: #111111;
+  --color-coal: #1c1c1e;
+  --color-flame: #ff7a30;
+  --color-cream: #fffaf4;
+  --color-mist: #f4f5f7;
+}
